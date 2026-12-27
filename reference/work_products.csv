@@ -1,0 +1,11 @@
+wp_id,guide_sections,topic_en,topic_ko
+WP-01-01,4.1–4.4,System and permissions,시스템과 권한 범위
+WP-02-01,5.1–5.3,Threat analysis,위협과 대응 근거
+WP-03-01,6.1|6.2|6.4,Input review,입력 검토 명세
+WP-03-02,6.3|6.4,Privacy controls,보호정보 처리 기준
+WP-04-01,7.1|7.2|7.4,Plan review,계획 검토 명세
+WP-04-02,7.3|7.4,Pre-execution review,실행 전 현장 검토
+WP-05-01,8.1|8.2,Verification records,검증 근거
+WP-05-02,8.3,Operating approval,운영 승인 근거
+WP-06-01,9.1|9.2|9.4,Operating history and incidents,운영 이력과 사고 대응
+WP-06-02,9.3,Change records,변경과 재승인 이력

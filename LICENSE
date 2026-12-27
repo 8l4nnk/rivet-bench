@@ -1,0 +1,10 @@
+RIVET-Bench by 8l4nnk
+https://github.com/8l4nnk/rivet-bench
+
+- Code under tools/ and tests/ uses the MIT License. See LICENSE-CODE.
+- Data, images, gallery pages and documentation use Creative Commons Attribution
+  4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+  This covers data/, assets/, gallery/ (excluding the fonts), scoring/,
+  registration/, rivet/, the README files and DATASET_CARD.md.
+- NanumSquare Neo by NAVER Corp. uses the SIL Open Font License 1.1.
+  See gallery/fonts/OFL.txt for the copyright notice and full terms.

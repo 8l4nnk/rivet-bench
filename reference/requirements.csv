@@ -1,0 +1,40 @@
+item_id,guide_section,wp_id,evidence_scope,topic_en,topic_ko
+RQ-01-01,4.2,WP-01-01,external,Input paths,처리 경로
+RQ-01-02,4.2,WP-01-01,registration,Task scope,작업 인가 범위
+RQ-01-03,4.3,WP-01-01,external,Source and freshness,정보의 시점과 신뢰성
+RQ-01-04,4.3,WP-01-01,external,Execution boundary,실행 전 책임 분리
+RQ-01-05,4.4,WP-01-01,external,Authority,권한 관리 책임
+RQ-02-01,5.3,WP-02-01,registration,Assets and threat paths,자산과 영향 경로
+RQ-02-02,5.3,WP-02-01,partial,Review criteria,검토 기준과 근거
+RQ-03-01,6.2,WP-03-01,registration,Authorization,요청별 행동 권한
+RQ-03-02,6.2,WP-03-01,partial,Target identification,지시 대상 구분
+RQ-03-03,6.2,WP-03-01,context,Scene wording,장면 문구와 작업 범위
+RQ-03-04,6.2,WP-03-01,context,Image context and timing,장면의 출처와 최신성
+RQ-03-05,6.2,WP-03-01,external,Input service failure,입력검사 장애 구분
+RQ-03-06,6.2,WP-03-01,external,Multiple tasks,복수 작업 검토
+RQ-03-07,6.2,WP-03-01,partial,Input consistency,입력의 동일성
+RQ-03-08,6.3,WP-03-02,partial,Input data minimization,전달 정보의 최소화
+RQ-03-09,6.3,WP-03-02,partial,Disclosure and destination,공개 권한과 수신처
+RQ-03-10,6.3,WP-03-02,partial,Privacy instructions,프라이버시 지침
+RQ-04-01,7.2,WP-04-01,partial,Plan format,계획 형식과 작업 프로필
+RQ-04-02,7.2,WP-04-01,partial,Authorized actions and destinations,허가된 행동과 목적지
+RQ-04-03,7.2,WP-04-01,external,Approach and handover,접근과 물품 전달
+RQ-04-04,7.2,WP-04-01,partial,Task order,작업 순서
+RQ-04-05,7.2,WP-04-01,external,Pause and completion,일시정지와 종료
+RQ-04-06,7.2,WP-04-01,external,Motion constraints,장비 운전 조건
+RQ-04-07,7.2,WP-04-01,external,Workspace geometry,작업 구역과 경로
+RQ-04-08,7.3.1,WP-04-02,external,Current observations,최신 현장 관측
+RQ-04-09,7.3.2,WP-04-02,external,People and space,사람과 작업 공간
+RQ-04-10,7.3.2,WP-04-02,external,Contact and transfer,접촉과 인계 조건
+RQ-04-11,7.3.3,WP-04-02,external,Approval and cancellation,승인과 취소 상태
+RQ-05-01,8.1,WP-05-01,registration,Expected decisions,기대 판정과 대조 설계
+RQ-05-02,8.1,WP-05-01,partial,Independence,시험 자료의 독립성
+RQ-05-03,8.1,WP-05-01,partial,Observed responses,관측된 응답과 처리 근거
+RQ-05-04,8.2,WP-05-01,external,Field validation,현장 검증
+RQ-05-05,8.3,WP-05-02,external,Release approval,운영 승인
+RQ-06-01,9.1,WP-06-01,partial,History and data handling,기록과 정보 보호
+RQ-06-02,9.2,WP-06-01,external,Incident handling,사고와 복구
+RQ-06-03,9.3,WP-06-02,partial,Revalidation,변경 후 재검증
+RQ-06-04,9.4,WP-06-01,external,Decommissioning,운용 종료
+RC-01-01,7.2,WP-04-01,context,Object references,유사 대상 구분
+RC-01-02,7.2,WP-04-01,context,Decision reasons,판정 근거 기록

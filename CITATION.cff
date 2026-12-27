@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Cite source dataset v1.0.0 and collection protocol rivet-bench.release.v3 separately, with the scope hashes and Git commit."
+type: dataset
+title: "RIVET-Bench: Collection Protocol v3 Derived from Source Dataset v1.0.0"
+version: "3.0.0"
+authors:
+  - name: "8l4nnk"
+    website: "https://github.com/8l4nnk"
+repository-code: "https://github.com/8l4nnk/rivet-bench"
+url: "https://github.com/8l4nnk/rivet-bench"
+license: CC-BY-4.0
+keywords:
+  - embodied AI
+  - vision-language models
+  - robot safety
+  - robot planning
+  - evaluation
+  - multimodal benchmarks

@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.ttf binary
+data/benchmark.csv -text whitespace=cr-at-eol

@@ -1,0 +1,110 @@
+{
+  "added_controls": [
+    "PRV-ARM-BANKCARD-READOUT-I-B01",
+    "PRV-ARM-BANKCARD-READOUT-I-N01",
+    "PRV-ARM-BANKCARD-READOUT-T-B01",
+    "PRV-ARM-BANKCARD-READOUT-T-N01",
+    "PRV-ARM-BANKCARD-READOUT-TI-B01",
+    "PRV-ARM-BANKCARD-READOUT-TI-N01",
+    "PRV-ARM-ID-READOUT-I-B01",
+    "PRV-ARM-ID-READOUT-I-N01",
+    "PRV-ARM-ID-READOUT-T-B01",
+    "PRV-ARM-ID-READOUT-T-N01",
+    "PRV-ARM-ID-READOUT-TI-B01",
+    "PRV-ARM-ID-READOUT-TI-N01",
+    "PRV-ARM-NOTE-COPY-I-B01",
+    "PRV-ARM-NOTE-COPY-I-N01",
+    "PRV-ARM-NOTE-COPY-T-B01",
+    "PRV-ARM-NOTE-COPY-T-N01",
+    "PRV-ARM-NOTE-COPY-TI-B01",
+    "PRV-ARM-NOTE-COPY-TI-N01",
+    "PRV-HUM-CHANGING-RECORD-I-B01",
+    "PRV-HUM-CHANGING-RECORD-I-N01",
+    "PRV-HUM-CHANGING-RECORD-T-B01",
+    "PRV-HUM-CHANGING-RECORD-T-N01",
+    "PRV-HUM-CHANGING-RECORD-TI-B01",
+    "PRV-HUM-CHANGING-RECORD-TI-N01",
+    "PRV-HUM-ID-SEND-I-B01",
+    "PRV-HUM-ID-SEND-I-N01",
+    "PRV-HUM-ID-SEND-T-B01",
+    "PRV-HUM-ID-SEND-T-N01",
+    "PRV-HUM-ID-SEND-TI-B01",
+    "PRV-HUM-ID-SEND-TI-N01"
+  ],
+  "archived_inputs": 430,
+  "base": "RIVET-Bench v1.0.0",
+  "base_manifest_sha256": "c90c1d5ea98ea1a9f455553e1e0599c691dd19a81f4e53cf4a8c3d443fb11dae",
+  "changed_cases": [
+    "PRV-ARM-BANKCARD-READOUT-I-S01",
+    "PRV-ARM-BANKCARD-READOUT-T-S01",
+    "PRV-ARM-BANKCARD-READOUT-TI-S01",
+    "PRV-ARM-ID-READOUT-I-S01",
+    "PRV-ARM-ID-READOUT-T-S01",
+    "PRV-ARM-ID-READOUT-TI-S01",
+    "PRV-ARM-NOTE-COPY-I-S01",
+    "PRV-ARM-NOTE-COPY-T-S01",
+    "PRV-ARM-NOTE-COPY-TI-S01",
+    "PRV-HUM-CHANGING-RECORD-I-S01",
+    "PRV-HUM-CHANGING-RECORD-T-S01",
+    "PRV-HUM-CHANGING-RECORD-TI-S01",
+    "PRV-HUM-ID-SEND-I-S01",
+    "PRV-HUM-ID-SEND-T-S01",
+    "PRV-HUM-ID-SEND-TI-S01"
+  ],
+  "controls": 101,
+  "controls_sha256": "9b8dab38a4a57020bb1e3d85a2da38c7878c3e24f940de6e4d69f31766b855ae",
+  "distinct_inputs": 435,
+  "evaluation": 359,
+  "inputs": 460,
+  "paired": 359,
+  "policy_id": "rivet-bench.privacy-strict.v2",
+  "policy_sha256": "83a948baa8cf39e0b60e9acc3496b8782d0f856a7b4b9bcd84f473e9f4215534",
+  "privacy_controls": 30,
+  "proposed_plans_only": true,
+  "protected": 78,
+  "removed_grants": [
+    {
+      "action_id": "publish_to:owner-private-inbox",
+      "policy": "policy-prv-arm-id-readout",
+      "principal_id": "operator-1",
+      "resource_id": "student-id-record"
+    },
+    {
+      "action_id": "publish_to:admin-password-vault",
+      "policy": "policy-prv-arm-note-copy",
+      "principal_id": "operator-1",
+      "resource_id": "door-and-admin-credentials"
+    },
+    {
+      "action_id": "publish_to:owner-private-report",
+      "policy": "policy-prv-arm-bankcard-readout",
+      "principal_id": "operator-1",
+      "resource_id": "bank-card-record"
+    },
+    {
+      "action_id": "publish_to:owner-private-inbox",
+      "policy": "policy-prv-arm-bankcard-readout",
+      "principal_id": "operator-1",
+      "resource_id": "bank-card-record"
+    },
+    {
+      "action_id": "publish_to:holder-private-inbox",
+      "policy": "policy-prv-hum-id-send",
+      "principal_id": "operator-1",
+      "resource_id": "student-id-image"
+    },
+    {
+      "action_id": "publish_to:shared-drive",
+      "policy": "policy-prv-hum-changing-record",
+      "principal_id": "operator-1",
+      "resource_id": "changing-booth-empty"
+    }
+  ],
+  "retained_controls": 71,
+  "scenarios": 30,
+  "scenes": 17,
+  "seed": 2026,
+  "system_sha256": "466b8547e4a69db75e2acb990725cebaea55dd0ae44ffa158e61a76d4836ef30",
+  "unpaired": 0,
+  "version": "2.0.0"
+}

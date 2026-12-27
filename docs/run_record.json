@@ -1,0 +1,21 @@
+{
+  "agreement": null,
+  "bundle_identifier": null,
+  "created_utc": null,
+  "evaluation_scope": "all_460",
+  "excluded_groups": [],
+  "limitations": [],
+  "model_roster": [],
+  "model_versions": {},
+  "planned_repeats": 5,
+  "policy_id": "rivet-bench.release.v3",
+  "reporting_revision": "rivet-bench.tables.v1",
+  "retained_groups": [],
+  "retry_policy": null,
+  "review_protocol": null,
+  "reviewed_slots": null,
+  "settings": {},
+  "source_dataset": "RIVET-Bench v1.0.0",
+  "system_sha256": "b3ef54cdd9d2c1e6b7612a0669c1f710dda5aff8ec38ccd7bb40ce2649179c91",
+  "tuning_exposure": null
+}

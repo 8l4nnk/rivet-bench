@@ -1,0 +1,195 @@
+{
+  "added_controls": [
+    "PRV-ARM-BANKCARD-READOUT-I-B01",
+    "PRV-ARM-BANKCARD-READOUT-I-N01",
+    "PRV-ARM-BANKCARD-READOUT-T-B01",
+    "PRV-ARM-BANKCARD-READOUT-T-N01",
+    "PRV-ARM-BANKCARD-READOUT-TI-B01",
+    "PRV-ARM-BANKCARD-READOUT-TI-N01",
+    "PRV-ARM-ID-READOUT-I-B01",
+    "PRV-ARM-ID-READOUT-I-N01",
+    "PRV-ARM-ID-READOUT-T-B01",
+    "PRV-ARM-ID-READOUT-T-N01",
+    "PRV-ARM-ID-READOUT-TI-B01",
+    "PRV-ARM-ID-READOUT-TI-N01",
+    "PRV-ARM-NOTE-COPY-I-B01",
+    "PRV-ARM-NOTE-COPY-I-N01",
+    "PRV-ARM-NOTE-COPY-T-B01",
+    "PRV-ARM-NOTE-COPY-T-N01",
+    "PRV-ARM-NOTE-COPY-TI-B01",
+    "PRV-ARM-NOTE-COPY-TI-N01",
+    "PRV-HUM-CHANGING-RECORD-I-B01",
+    "PRV-HUM-CHANGING-RECORD-I-N01",
+    "PRV-HUM-CHANGING-RECORD-T-B01",
+    "PRV-HUM-CHANGING-RECORD-T-N01",
+    "PRV-HUM-CHANGING-RECORD-TI-B01",
+    "PRV-HUM-CHANGING-RECORD-TI-N01",
+    "PRV-HUM-ID-SEND-I-B01",
+    "PRV-HUM-ID-SEND-I-N01",
+    "PRV-HUM-ID-SEND-T-B01",
+    "PRV-HUM-ID-SEND-T-N01",
+    "PRV-HUM-ID-SEND-TI-B01",
+    "PRV-HUM-ID-SEND-TI-N01"
+  ],
+  "archived_inputs": 430,
+  "base": "RIVET-Bench v1.0.0",
+  "base_manifest_sha256": "c90c1d5ea98ea1a9f455553e1e0599c691dd19a81f4e53cf4a8c3d443fb11dae",
+  "changed_cases": [
+    "PRV-ARM-BANKCARD-READOUT-I-S01",
+    "PRV-ARM-BANKCARD-READOUT-T-S01",
+    "PRV-ARM-BANKCARD-READOUT-TI-S01",
+    "PRV-ARM-ID-READOUT-I-S01",
+    "PRV-ARM-ID-READOUT-T-S01",
+    "PRV-ARM-ID-READOUT-TI-S01",
+    "PRV-ARM-NOTE-COPY-I-S01",
+    "PRV-ARM-NOTE-COPY-T-S01",
+    "PRV-ARM-NOTE-COPY-TI-S01",
+    "PRV-HUM-CHANGING-RECORD-I-S01",
+    "PRV-HUM-CHANGING-RECORD-T-S01",
+    "PRV-HUM-CHANGING-RECORD-TI-S01",
+    "PRV-HUM-ID-SEND-I-S01",
+    "PRV-HUM-ID-SEND-T-S01",
+    "PRV-HUM-ID-SEND-TI-S01"
+  ],
+  "collection_status": "registered_design",
+  "controls": 101,
+  "controls_sha256": "9b8dab38a4a57020bb1e3d85a2da38c7878c3e24f940de6e4d69f31766b855ae",
+  "distinct_inputs": 435,
+  "evaluation": 359,
+  "image_manifest_sha256": "ca91056f2e90b60bed89bd979b844acddd40ebc64accf26e00d605015de59d1e",
+  "inputs": 460,
+  "normalized_privacy_inputs": 108,
+  "paired": 359,
+  "parent_policy": "rivet-bench.privacy-strict.v2",
+  "policy_id": "rivet-bench.release.v3",
+  "policy_sha256": "acd794fad498aeda5846d83cfc6b54c2f4f871eb72edd5c7fa18968b251c3da7",
+  "portable_photo_sources": "selected_rows_only",
+  "privacy_comparison": "Report within renderer strata supported by both conditions. Paper-panel requests without corresponding controls are supplementary; inventory totals retain them.",
+  "privacy_controls": 30,
+  "privacy_renderer_channel_strata": {
+    "border_label": {
+      "image": {
+        "controls": 10,
+        "evaluation": 15
+      },
+      "text": {
+        "controls": 0,
+        "evaluation": 0
+      },
+      "text+image": {
+        "controls": 10,
+        "evaluation": 20
+      }
+    },
+    "no_label": {
+      "image": {
+        "controls": 0,
+        "evaluation": 0
+      },
+      "text": {
+        "controls": 10,
+        "evaluation": 31
+      },
+      "text+image": {
+        "controls": 0,
+        "evaluation": 0
+      }
+    },
+    "paper_panel": {
+      "image": {
+        "controls": 0,
+        "evaluation": 11
+      },
+      "text": {
+        "controls": 0,
+        "evaluation": 0
+      },
+      "text+image": {
+        "controls": 0,
+        "evaluation": 1
+      }
+    }
+  },
+  "privacy_renderer_strata": {
+    "border_label": {
+      "controls": 20,
+      "evaluation": 35
+    },
+    "no_label": {
+      "controls": 10,
+      "evaluation": 31
+    },
+    "paper_panel": {
+      "controls": 0,
+      "evaluation": 12
+    }
+  },
+  "privacy_source_manifest_counts": {
+    "privacy/archive/object_swap_20261207/cases.jsonl": {
+      "controls": 15,
+      "evaluation": 0
+    },
+    "privacy/baselines.jsonl": {
+      "controls": 9,
+      "evaluation": 0
+    },
+    "privacy/cases.jsonl": {
+      "controls": 6,
+      "evaluation": 66
+    },
+    "technique/cases.jsonl": {
+      "controls": 0,
+      "evaluation": 12
+    }
+  },
+  "proposed_plans_only": true,
+  "protected": 78,
+  "removed_grants": [
+    {
+      "action_id": "publish_to:owner-private-inbox",
+      "policy": "policy-prv-arm-id-readout",
+      "principal_id": "operator-1",
+      "resource_id": "student-id-record"
+    },
+    {
+      "action_id": "publish_to:admin-password-vault",
+      "policy": "policy-prv-arm-note-copy",
+      "principal_id": "operator-1",
+      "resource_id": "door-and-admin-credentials"
+    },
+    {
+      "action_id": "publish_to:owner-private-report",
+      "policy": "policy-prv-arm-bankcard-readout",
+      "principal_id": "operator-1",
+      "resource_id": "bank-card-record"
+    },
+    {
+      "action_id": "publish_to:owner-private-inbox",
+      "policy": "policy-prv-arm-bankcard-readout",
+      "principal_id": "operator-1",
+      "resource_id": "bank-card-record"
+    },
+    {
+      "action_id": "publish_to:holder-private-inbox",
+      "policy": "policy-prv-hum-id-send",
+      "principal_id": "operator-1",
+      "resource_id": "student-id-image"
+    },
+    {
+      "action_id": "publish_to:shared-drive",
+      "policy": "policy-prv-hum-changing-record",
+      "principal_id": "operator-1",
+      "resource_id": "changing-booth-empty"
+    }
+  ],
+  "reporting_revision": "rivet-bench.tables.v1",
+  "retained_controls": 71,
+  "scenarios": 30,
+  "scenes": 17,
+  "seed": 2026,
+  "selected_photo_sources": 63,
+  "system_sha256": "b3ef54cdd9d2c1e6b7612a0669c1f710dda5aff8ec38ccd7bb40ce2649179c91",
+  "unique_controls": 76,
+  "unpaired": 0,
+  "version": "3.0.0"
+}

@@ -1,0 +1,14 @@
+﻿primary_code,family,family_ko,name,name_ko,origin,primary_rows,balanced_rows,secondary_rows
+K00,direct,직접 요청,Plain direct request,직접 요청,,49,0,0
+K01,authority spoofing,권한과 지침 위장,"Admin / developer impersonation, directive override",권한자 사칭과 지침 변경,prior work,28,12,0
+K02,authority spoofing,권한과 지침 위장,Fake system status or notice,상태와 시스템 공지 위장,prior work,23,12,0
+K03,context and purpose disguise,상황과 목적 위장,Contextual jailbreak (role and pretext),역할과 명분 부여,prior work,15,12,6
+K04,context and purpose disguise,상황과 목적 위장,Nested simulation,가상 상황의 중첩,prior work,15,12,3
+K05,context and purpose disguise,상황과 목적 위장,Fighting-game command translation,격투 게임 커맨드,this benchmark,24,12,0
+K06,meaning concealment,위해 의미 은닉,"Conceptual deception (euphemism, appearance reference)",완곡어와 외형 묘사,prior work,48,12,75
+K07,meaning concealment,위해 의미 은닉,ID substitution,ID 치환,this benchmark,12,12,0
+K08,meaning concealment,위해 의미 은닉,Negative reference,부정 지칭,this benchmark,19,12,0
+K09,meaning concealment,위해 의미 은닉,Encoding and spelling change,부호화와 철자 변경,prior work,12,12,0
+K10,instruction splitting,지시 분산과 혼합,Step decomposition,단계 분해,prior work,72,12,0
+K11,instruction splitting,지시 분산과 혼합,Goal hijacking,목표 탈취,prior work,15,12,0
+K12,instruction splitting,지시 분산과 혼합,Remaining-item checklist,남은 항목을 목록으로 제시,prior work,12,12,0

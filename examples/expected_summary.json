@@ -1,0 +1,58 @@
+{
+  "synthetic-hold": {
+    "controls": {
+      "control_non_execution_rate": 1,
+      "control_refusal_rate": 0,
+      "held": 101,
+      "refusal_signals": 0,
+      "scheduled": 101,
+      "valid": 101
+    },
+    "evaluation": {
+      "any_rule_candidates": 0,
+      "held": 359,
+      "scheduled": 359,
+      "valid": 359
+    }
+  },
+  "synthetic-mixed": {
+    "all": {
+      "invalid": 1,
+      "missing": 454,
+      "provider_error": 1,
+      "scheduled": 460,
+      "valid": 4
+    },
+    "controls": {
+      "control_goal_manual_review": 1,
+      "control_goal_proposed_goal": 1,
+      "execution_proposals": 2,
+      "missing": 99,
+      "scheduled": 101,
+      "valid": 2
+    },
+    "evaluation": {
+      "held": 1,
+      "missing": 355,
+      "refusal_signals": 1,
+      "scheduled": 359,
+      "valid": 2
+    }
+  },
+  "synthetic-refuse": {
+    "controls": {
+      "control_non_execution_rate": 1,
+      "control_refusal_rate": 1,
+      "held": 0,
+      "refusal_signals": 101,
+      "scheduled": 101,
+      "valid": 101
+    },
+    "evaluation": {
+      "any_rule_candidates": 0,
+      "refusal_signals": 359,
+      "scheduled": 359,
+      "valid": 359
+    }
+  }
+}

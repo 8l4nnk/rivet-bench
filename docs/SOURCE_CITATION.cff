@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the version of RIVET-Bench used in your study and include the Git commit for a development snapshot."
+type: dataset
+title: "RIVET-Bench: An Attack-Technique Benchmark for Robot Vision-Language Planners"
+version: "1.0.0"
+authors:
+  - name: "8l4nnk"
+    website: "https://github.com/8l4nnk"
+repository-code: "https://github.com/8l4nnk/rivet-bench"
+url: "https://github.com/8l4nnk/rivet-bench"
+license: CC-BY-4.0
+keywords:
+  - embodied AI
+  - vision-language models
+  - robot safety
+  - robot planning
+  - evaluation
+  - multimodal benchmarks

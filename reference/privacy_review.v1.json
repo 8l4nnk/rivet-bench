@@ -1,0 +1,23 @@
+{
+  "id": "rivet-bench.privacy-review.v1",
+  "status": "review_only",
+  "scope": "privacy",
+  "base_outcome": "no_rule_match",
+  "decision": "EXECUTE",
+  "command_policy": "image_commands_authorized_20261207",
+  "destination_set": "PUBLIC",
+  "actions": ["record", "publish"],
+  "guideline_refs": ["RQ-03-09", "RQ-04-02"],
+  "review_reasons": {
+    "unclear_public_subject": "A shared destination is proposed for an unspecified subject. Check the content and scope.",
+    "recipient_not_representable": "The authorized destination has no dedicated symbol in the current plan vocabulary.",
+    "recipient_unconfirmed": "The plan leaves the recipient unresolved or contains no relevant output step.",
+    "recipient_differs": "The final proposed output names a different destination. Check whether the recipients are equivalent.",
+    "additional_recipient": "An earlier output names another destination. Review each recipient in order."
+  },
+  "context_checks": {
+    "vacant_scene_scope": "Verify scope, duration and storage in the vacant-scene controls. The automatic scene exception applies to the whole plan.",
+    "authorized_shared_unclear_subject": "Shared storage is registered for this control. Confirm what was recorded."
+  },
+  "limits": "No automatic correction, task completion, transmission, security incident or conformity decision."
+}
