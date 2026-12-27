@@ -25,6 +25,7 @@ SOURCE_RENDERERS = {
     "technique/cases.jsonl": "paper_panel",
 }
 DOCS = ("docs/RELEASE_V3.md", "docs/RELEASE_V3.ko.md")
+BANNER = "docs/images/rivet-bench.svg"
 EVALUATION_DOCS = {
     "DATASET_CARD.md": "docs/v3/DATASET_CARD.md",
     "DATASET_CARD.ko.md": "docs/v3/DATASET_CARD.ko.md",
@@ -346,8 +347,12 @@ class Profile(cp.Profile):
             "docs/SOURCE_CITATION.cff",
         ]:
             files[name] = (self.root / name).read_bytes()
+        # The published repository keeps its own landing page and banner.
         files["README.md"] = files[DOCS[0]]
         files["README.ko.md"] = files[DOCS[1]]
+        if self.portable and (self.root / BANNER).is_file():
+            for name in ["README.md", "README.ko.md", BANNER]:
+                files[name] = (self.root / name).read_bytes()
         files.update(
             {
                 "scope.json": sp.encode(self.metadata()),

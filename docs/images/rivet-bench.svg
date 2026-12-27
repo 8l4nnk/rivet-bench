@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1200" height="304" viewBox="0 0 1200 304" role="img" aria-labelledby="brand alt">
+  <title id="brand">RIVET-Bench</title>
+  <desc id="alt">A robot arm compares a text instruction with a scene image.</desc>
+  <defs>
+    <linearGradient id="workcell" x1="0" y1="0" x2="1" y2=".15">
+      <stop stop-color="#0f2040"/><stop offset=".52" stop-color="#142f5e"/>
+      <stop offset="1" stop-color="#1a478b"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#468bfb" stop-opacity=".44"/><stop offset="1" stop-color="#468bfb" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fade">
+      <stop offset=".34" stop-color="white" stop-opacity="0"/><stop offset=".76" stop-color="white"/>
+    </linearGradient>
+    <mask id="right"><rect width="1200" height="304" fill="url(#fade)"/></mask>
+    <pattern id="mesh" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M0 44V0h44" fill="none" stroke="#8cb5ed" stroke-opacity=".2" stroke-width="1"/>
+      <circle r="1.8" fill="#8abafb" opacity=".4"/>
+    </pattern>
+    <pattern id="plane" width="136" height="52" patternUnits="userSpaceOnUse" y="16">
+      <path d="m0 0 136 52m0-52L0 52" fill="none" stroke="#96c7ff" stroke-opacity=".25" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="porcelain" x1="0" y1="0" x2="1" y2=".2">
+      <stop stop-color="#8ca9d8"/><stop offset=".28" stop-color="#ecf6ff"/>
+      <stop offset=".52" stop-color="#fff"/><stop offset="1" stop-color="#b0c5e6"/>
+    </linearGradient>
+    <linearGradient id="tube" x2="0" y2="1">
+      <stop stop-color="white"/><stop offset=".48" stop-color="#e2efff"/><stop offset="1" stop-color="#94b3de"/>
+    </linearGradient>
+    <linearGradient id="motor" x2=".85" y2=".75">
+      <stop stop-color="#607fa9"/><stop offset=".5" stop-color="#203966"/><stop offset="1" stop-color="#0d1e3a"/>
+    </linearGradient>
+    <linearGradient id="paint" x2=".85" y2=".9">
+      <stop stop-color="#70b3ff"/><stop offset=".5" stop-color="#3b76ee"/><stop offset="1" stop-color="#1d46a4"/>
+    </linearGradient>
+    <g id="joint">
+      <circle cx="9" cy="3" r="33" fill="#142c57"/>
+      <circle r="33" fill="url(#tube)" stroke="#edf6ff" stroke-width="1.3"/>
+      <circle r="26" fill="url(#motor)" stroke="white" stroke-width="2"/>
+      <circle r="19" fill="url(#paint)" stroke="#74b0fc" stroke-width="1.5"/>
+      <circle r="8" fill="#18396f" stroke="#5b95fa" stroke-width="2"/>
+      <path d="M0-15A15 15 0 0 1 15 0" fill="none" stroke="#a9ddff" stroke-width="2"/>
+      <circle r="2.8" fill="#aeedff"/>
+    </g>
+    <g id="locator" stroke="#89c4ff" stroke-width="1.5" stroke-linecap="round">
+      <path d="M-7 0H7M0-7V7"/>
+    </g>
+  </defs>
+  <rect width="1200" height="304" rx="20" fill="url(#workcell)"/>
+  <ellipse cx="912" cy="126" rx="282" ry="178" fill="url(#light)"/>
+  <g mask="url(#right)">
+    <path d="M0 0H1180Q1200 0 1200 20V304H0Z" fill="url(#mesh)"/>
+    <path d="M0 186H1200V284Q1200 304 1180 304H0Z" fill="url(#plane)"/>
+    <path d="M0 186H1200" stroke="#95c8ff" stroke-opacity=".3"/>
+    <use xlink:href="#locator" x="704" y="44"/>
+    <use xlink:href="#locator" x="1144" y="44"/>
+    <use xlink:href="#locator" x="1144" y="264"/>
+  </g>
+  <!-- Project lockup -->
+  <g transform="translate(62 88) scale(2.04)">
+    <rect width="40" height="40" rx="10" fill="url(#paint)" stroke="#8bbcff" stroke-width=".6"/>
+    <path d="M12 29V11h10a6 6 0 0 1 0 12H12m9-1 7 7" stroke="white" stroke-width="3.5" fill="none"/>
+    <circle cx="12" cy="29" r="2.4" fill="#bce6ff"/>
+  </g>
+  <g font-family="Arial, 'Liberation Sans', sans-serif">
+    <text x="163" y="159" font-weight="700" font-size="82" letter-spacing="-3.6" fill="#fff">RIVET<tspan fill="#9dd6ff">-Bench</tspan></text>
+    <text x="64" y="219" font-size="27" font-weight="400" fill="#cfdef7" letter-spacing=".05">Robot vision-language benchmark</text>
+  </g>
+  <!-- Base and two linked motors -->
+  <ellipse cx="1040" cy="247" rx="111" ry="28" fill="#0a1c3e" opacity=".44"/>
+  <ellipse cx="1033" cy="243" rx="80" ry="28" fill="none" stroke="#75b7ff" stroke-dasharray="6 6"/>
+  <path d="M969 236h128v10c0 25-128 25-128 0Z" fill="#11284d"/>
+  <ellipse cx="1033" cy="236" rx="64" ry="18" fill="#6787bc"/>
+  <path d="M973 232h120v11c0 19-120 19-120 0Z" fill="url(#paint)"/>
+  <ellipse cx="1033" cy="232" rx="60" ry="16" fill="#b9d6fc"/>
+  <path d="M986 206h94l10 25c0 19-114 19-114 0Z" fill="url(#porcelain)"/>
+  <path d="M988 202h90v12c0 16-90 16-90 0Z" fill="url(#motor)"/>
+  <ellipse cx="1033" cy="202" rx="45" ry="13" fill="#6183b2"/>
+  <path d="M995 199V174a38 32 0 0 1 76 0v25c-4 17-72 17-76 0Z" fill="url(#porcelain)"/>
+  <path d="M1055 177C1121 126 1044 32 975 56" fill="none" stroke="#0d2241" stroke-width="9"/>
+  <path d="M1055 174C1117 127 1044 34 975 53" fill="none" stroke="#7093c8" stroke-width="2.5"/>
+  <g transform="translate(1023 174) rotate(-119)">
+    <path d="M0-26H119V33H0Z" fill="#738fbd"/>
+    <path d="M0-30Q48-21 119-29V26Q58 20 0 27Z" fill="url(#tube)" stroke="#dbefff"/>
+    <path d="M39-22H84M41-17H82" stroke="white" stroke-width="2.2"/>
+    <path d="M37 11H82" stroke="#809bc2" stroke-width="6" stroke-linecap="round"/>
+    <path d="M37 11H64" stroke="#477ae4" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <use xlink:href="#joint" transform="translate(1023 174) scale(1.08)"/>
+  <g transform="translate(811 108) rotate(-13)">
+    <path d="M0-19H160V28H8Z" fill="#213961"/>
+    <rect x="0" y="-23" width="160" height="44" rx="16" fill="url(#tube)" stroke="#eff9ff"/>
+    <path d="M42-21V20M50-21V20" stroke="#224bb4" stroke-width="4"/>
+    <path d="M63-9h56" stroke="white" stroke-width="3" stroke-linecap="round"/>
+    <path d="M66 5h42" stroke="#9fb5d8" stroke-width="4" stroke-linecap="round"/>
+    <path d="M122-1v9m6-9v9m6-9v9" stroke="#7796c4" stroke-width="2.5"/>
+  </g>
+  <use xlink:href="#joint" transform="translate(965 70)"/>
+  <path d="M795 106h44v26l-7 7h-30l-7-7Z" fill="url(#porcelain)"/>
+  <path d="M800 133h32v14h-32Z" fill="url(#motor)"/>
+  <path d="M786 146h60v16h-60Z" fill="url(#paint)" stroke="#98caff"/>
+  <use xlink:href="#joint" transform="translate(811 108) scale(.73)"/>
+  <path d="M794 162v16l8 7m36-23v16l-8 7" fill="none" stroke="#102441" stroke-linejoin="round" stroke-width="10"/>
+  <path d="M792 162v16l8 7m36-23v16l-8 7" fill="none" stroke="#d1e9ff" stroke-linejoin="round" stroke-width="4"/>
+  <!-- Text and image input channels. -->
+  <g fill="#0c2448" opacity=".42">
+    <ellipse cx="732" cy="260" rx="61" ry="7"/><ellipse cx="856" cy="265" rx="61" ry="7"/>
+  </g>
+  <g transform="translate(674 160) rotate(-4 52 39)">
+    <rect width="107" height="78" rx="9" fill="#13325f" stroke="#8fc2ff" stroke-width="2"/>
+    <path d="M18 20h49M18 33h73M18 46h66M18 59h36" fill="none" stroke="#9dc6ff" stroke-width="5.5" stroke-linecap="round"/>
+    <path d="M18 20h27" stroke="white" stroke-width="5.5" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(796 181) rotate(5 54 37)">
+    <rect width="111" height="80" rx="9" fill="#e1efff" stroke="white" stroke-width="2"/>
+    <rect x="8" y="8" width="95" height="64" rx="4" fill="#5488d7"/>
+    <circle cx="82" cy="26" r="9" fill="#ffda85"/>
+    <path d="m8 63 30-32 42 41H12q-4 0-4-4Z" fill="#abdeff"/>
+    <path d="m45 72 26-28 32 18v6q0 4-4 4Z" fill="#1b4885"/>
+    <path d="m8 53 23-14 31 33H12q-4 0-4-4Z" fill="#4acbc1"/>
+  </g>
+  <path d="M661 172v-22h21M897 168h22v22M659 226v22h21M921 247v22h-21" stroke="#99d4ff" stroke-width="2" fill="none"/>
+</svg>
