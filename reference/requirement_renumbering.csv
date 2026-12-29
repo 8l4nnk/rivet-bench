@@ -1,0 +1,14 @@
+source_id,guideline_id,status,note
+RQ-03-06,,merged,Multiple tasks. Now part of the introduction to section 6.2.
+RQ-03-07,RQ-03-06,renumbered,Input consistency
+RQ-03-08,RQ-03-07,renumbered,Input data minimization
+RQ-03-09,RQ-03-08,renumbered,Disclosure and destination
+RQ-03-10,RQ-03-09,renumbered,Privacy instructions
+RQ-04-05,,merged,Pause and completion. The resume condition is now part of RQ-04-04.
+RQ-04-06,RQ-04-05,renumbered,Motion constraints
+RQ-04-07,RQ-04-06,renumbered,Workspace geometry
+RQ-04-08,RQ-04-07,renumbered,Current observations
+RQ-04-09,RQ-04-08,renumbered,People and space
+RQ-04-10,RQ-04-09,renumbered,Contact and transfer
+RQ-04-11,RQ-04-10,renumbered,Approval and cancellation
+RC-01-02,,merged,Decision reasons. Reasons are recorded under RQ-06-01.

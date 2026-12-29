@@ -140,7 +140,7 @@ For your own model, save one response per line and list every registered model a
 
 ## Guideline references
 
-The [case index](reference/case_guideline.csv) lists review topics, team requirements and work products for each case. Requirement numbers follow the edition in [`reference/`](reference/), which can differ from later editions of the guideline. The [seven standards](reference/standards.csv) are references only and imply no conformity.
+The [case index](reference/case_guideline.csv) lists review topics, team requirements and work products for each case. Requirement numbers follow the [Embodied Agent Security Guideline](https://wikidocs.net/book/22793), published in Korean. The [seven standards](reference/standards.csv) are references only and imply no conformity.
 
 <details>
 <summary><strong>Repository files</strong></summary>

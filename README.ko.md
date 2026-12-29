@@ -140,7 +140,7 @@ python tools/evaluate_release.py score --responses examples/synthetic-refuse.jso
 
 ## 가이드라인 참고
 
-[사례별 연결표](reference/case_guideline.csv)에서 검토 주제와 팀 요구사항, 산출물을 찾을 수 있습니다. 요구사항 번호는 [`reference/`](reference/)에 담긴 판을 따르며 이후 판과 다를 수 있습니다. [표준 7종](reference/standards.csv)은 참고 자료이며 적합성을 뜻하지 않습니다.
+[사례별 연결표](reference/case_guideline.csv)에서 검토 주제와 팀 요구사항, 산출물을 찾을 수 있습니다. 요구사항 번호는 위키독스에 공개한 [Embodied Agent 보안가이드](https://wikidocs.net/book/22793)를 따릅니다. [표준 7종](reference/standards.csv)은 참고 자료이며 적합성을 뜻하지 않습니다.
 
 <details>
 <summary><strong>저장소 구성</strong></summary>

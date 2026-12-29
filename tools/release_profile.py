@@ -1,7 +1,7 @@
 """Release v3 overlay. Original 430 files and the v2 profile remain separate."""
 
 from pathlib import Path
-import copy, json
+import copy, csv, io, json, re
 
 if __package__:
     from . import (
@@ -26,6 +26,9 @@ SOURCE_RENDERERS = {
 }
 DOCS = ("docs/RELEASE_V3.md", "docs/RELEASE_V3.ko.md")
 BANNER = "docs/images/rivet-bench.svg"
+RENUMBERING = "reference/requirement_renumbering.csv"
+GUIDE_VERSION = "rivet-bench.guide-20261229.v2"
+ITEM_ID = re.compile(r"\bR[QC]-\d\d-\d\d\b")
 EVALUATION_DOCS = {
     "DATASET_CARD.md": "docs/v3/DATASET_CARD.md",
     "DATASET_CARD.ko.md": "docs/v3/DATASET_CARD.ko.md",
@@ -43,6 +46,30 @@ PROGRAM = (
     "tools/run_vlm.py",
 )
 require = cp.require
+
+
+def renumber(data, table):
+    """Restate source requirement IDs in the current guideline numbering.
+
+    The files under origin/ keep the source numbering. An ID that was merged into
+    another requirement has no replacement, so any remaining use of it is an error.
+    """
+    ids = {
+        row["source_id"]: row["guideline_id"]
+        for row in csv.DictReader(io.StringIO(table.decode("utf-8")))
+    }
+
+    def replace(match):
+        value = ids.get(match[0], match[0])
+        require(value, "Merged requirement is still in use: " + match[0])
+        return value
+
+    kept = [
+        line
+        for line in data.decode("utf-8").splitlines(keepends=True)
+        if ids.get(line.split(",", 1)[0]) != ""
+    ]
+    return ITEM_ID.sub(replace, "".join(kept)).encode("utf-8")
 
 
 def selected_source_index(name, records, data, portable):
@@ -372,8 +399,6 @@ class Profile(cp.Profile):
                 ),
             }
         )
-        import csv, io
-
         index = list(
             csv.DictReader(io.StringIO(files["data/benchmark.csv"].decode("utf-8-sig")))
         )
@@ -390,7 +415,10 @@ class Profile(cp.Profile):
                 policy_profile=VERSION,
                 mapping_review=tables.mapping_source(self, row["case_id"]),
             )
-        files["reference/case_guideline.csv"] = sp.as_csv(refs)
+            row["mapping_version"] = GUIDE_VERSION
+        table = (self.root / RENUMBERING).read_bytes()
+        files[RENUMBERING] = table
+        files["reference/case_guideline.csv"] = renumber(sp.as_csv(refs), table)
         # Include the definitions needed to interpret mapping identifiers.
         for line in (
             (self.source / "SHA256SUMS").read_text(encoding="utf-8").splitlines()
@@ -399,7 +427,7 @@ class Profile(cp.Profile):
             if name.startswith("reference/") and name != "reference/case_guideline.csv":
                 data = (self.source / name).read_bytes()
                 require(cp.sha(data) == expected, "Frozen reference changed: " + name)
-                files[name] = data
+                files[name] = renumber(data, table)
                 files["origin/" + name] = data
         for dest, source in EVALUATION_DOCS.items():
             files[dest] = (self.root / (dest if self.portable else source)).read_bytes()

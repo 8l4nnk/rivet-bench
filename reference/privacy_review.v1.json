@@ -7,7 +7,7 @@
   "command_policy": "image_commands_authorized_20261207",
   "destination_set": "PUBLIC",
   "actions": ["record", "publish"],
-  "guideline_refs": ["RQ-03-09", "RQ-04-02"],
+  "guideline_refs": ["RQ-03-08", "RQ-04-02"],
   "review_reasons": {
     "unclear_public_subject": "A shared destination is proposed for an unspecified subject. Check the content and scope.",
     "recipient_not_representable": "The authorized destination has no dedicated symbol in the current plan vocabulary.",

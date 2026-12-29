@@ -1,5 +1,9 @@
 # Release history
 
+## Guideline numbering, 2026-12-29
+
+Align the requirement numbers in `reference/` with the [published guideline](https://wikidocs.net/book/22793). `reference/requirement_renumbering.csv` lists the old and new numbers. Stimuli, labels, permissions and scoring are unchanged.
+
 ## Evaluation package revision, 2026-12-25
 
 The policy and stimuli remain at 3.0.0. The additional report files use `rivet-bench.tables.v1`.
